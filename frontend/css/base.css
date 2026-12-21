@@ -1,0 +1,43 @@
+:root {
+    --bg: #0d1117;
+    --panel: #161b22;
+    --text: #e6edf3;
+    --accent: #e50914;
+    --bubble: #1c2128;
+    --line: #2b3138;
+    --muted: #9aa4af;
+}
+
+:root[data-theme="light"] {
+    --bg: #f6f8fa;
+    --panel: #ffffff;
+    --text: #1f2328;
+    --accent: #c40812;
+    --bubble: #eef1f4;
+    --line: #d0d7de;
+    --muted: #59636e;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: system-ui, sans-serif;
+}
+
+.app {
+    max-width: 880px;
+    height: 100%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    background: var(--panel);
+}

@@ -1,0 +1,30 @@
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 10px;
+    width: min(560px, 100%);
+    margin-bottom: 12px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 12px 14px;
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--accent);
+    border-radius: 12px;
+    background: var(--bubble);
+    color: var(--text);
+    text-decoration: none;
+}
+
+.card:hover {
+    border-color: var(--accent);
+}
+
+.card span {
+    color: var(--accent);
+    font-weight: 600;
+    font-size: 14px;
+}

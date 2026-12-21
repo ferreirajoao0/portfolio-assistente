@@ -1,0 +1,54 @@
+#msgs {
+    flex: 1;
+    overflow-y: auto;
+    padding: 16px;
+}
+
+.m {
+    width: fit-content;
+    max-width: 85%;
+    padding: 10px 14px;
+    border-radius: 16px;
+    margin-bottom: 12px;
+    overflow-wrap: anywhere;
+}
+
+.bot {
+    background: var(--bubble);
+    border-bottom-left-radius: 4px;
+    margin-right: auto;
+}
+
+.me {
+    background: var(--accent);
+    color: #fff;
+    border-bottom-right-radius: 4px;
+    margin-left: auto;
+}
+
+.m a {
+    color: inherit;
+    text-decoration: underline;
+}
+
+.typing {
+    display: flex;
+    gap: 5px;
+    padding: 14px;
+}
+
+.typing span {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--muted);
+    animation: bounce 1s infinite;
+}
+
+.typing span:nth-child(2) { animation-delay: 0.15s; }
+.typing span:nth-child(3) { animation-delay: 0.3s; }
+
+@keyframes bounce {
+    0%, 60%, 100% { opacity: 0.3; transform: none; }
+    30% { opacity: 1; transform: translateY(-4px); }
+}
