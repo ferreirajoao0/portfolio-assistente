@@ -1,7 +1,7 @@
-const API_URL = "https://assistente-pessoal-k3dk.onrender.com](https://assistente-pessoal-k3dk.onrender.com";
+const API_BASE_URL = "https://assistente-pessoal-k3dk.onrender.com";
 
 async function askApi(text) {
-    const response = await fetch(API_URL, {
+    const response = await fetch(`${API_BASE_URL}/api/chat`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ message: text })
