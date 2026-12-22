@@ -40,8 +40,9 @@ async function sendMessage(text) {
         const reply = await askApi(text);
         if (myChat !== chatId) return;
         typing.remove();
-        addMessage(reply, "bot");
-        addCards(extractRepos(reply));
+        const repos = extractRepos(reply);
+        addMessage(removeRepoLinks(reply), "bot");
+        addCards(repos);
     } catch (error) {
         if (myChat !== chatId) return;
         typing.remove();

@@ -52,3 +52,25 @@
     0%, 60%, 100% { opacity: 0.3; transform: none; }
     30% { opacity: 1; transform: translateY(-4px); }
 }
+
+.m {
+    line-height: 1.55;
+}
+
+.m p {
+    margin: 0 0 8px;
+}
+
+.m ul {
+    margin: 4px 0 8px;
+    padding-left: 20px;
+}
+
+.m li {
+    margin-bottom: 4px;
+}
+
+.m p:last-child,
+.m ul:last-child {
+    margin-bottom: 0;
+}

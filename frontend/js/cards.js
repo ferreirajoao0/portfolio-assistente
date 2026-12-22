@@ -13,6 +13,14 @@ function extractRepos(text) {
     return [...repos];
 }
 
+function removeRepoLinks(text) {
+    const regex = new RegExp(
+        "\\s*\\[([^\\]]+)\\]\\(https://github\\.com/" + GH_USER + "/[^)\\s]+\\)", "gi");
+    return text.replace(regex, function (match, label) {
+        const isGeneric = /^(repositório|repository|link|ver |github)/i.test(label.trim());
+        return isGeneric ? "" : " " + label;
+    });
+}
 function addCards(repos) {
     if (repos.length === 0) return;
 
