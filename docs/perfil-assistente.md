@@ -23,7 +23,7 @@ owner: João Victor Nunes Ferreira
 
 ## Estudos Atuais e Certificações
 - Certificações/cursos concluídos: Nano Curso de Desenvolvimento Java (FIAP, 60h) e Estruturas de Dados e Algoritmos (IFRS).
-- Em andamento / trilhas: Maratona Java Virado no Jiraya (DevDojo), PostgreSQL for Everybody (Universidade de Michigan/Coursera) e módulos de computação em nuvem (AWS).
+- Em andamento / trilhas: Maratona Java Virado no Jiraya do (DevDojo), PostgreSQL for Everybody (Universidade de Michigan/Coursera) e módulos de computação em nuvem (AWS).
 - Leituras planejadas: Clean Code e Head First Java.
 
 ## Projetos em Destaque
