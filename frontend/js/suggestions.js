@@ -1,9 +1,11 @@
 const SUGGESTIONS = [
-    "Qual é a sua stack?",
-    "Quais projetos você já fez?",
-    "Como posso te contatar?",
-    "O que você está estudando?",
-    "Que tipo de vaga você procura?"
+    "Qual é a stack do João?",
+    "Quais projetos o João já fez?",
+    "Como posso contatar o João?",
+    "O que o João está estudando?",
+    "Quais são os tipos de vagas de empregos que o João está procurando?",
+    "O João já tem experiêcia na área da tecnologia?",
+    "Quais empresas o João já trabalhou?"
 ];
 
 const chips = document.getElementById("chips");
