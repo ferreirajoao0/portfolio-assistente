@@ -28,7 +28,7 @@ owner: João Victor Nunes Ferreira
 ## Projetos em Destaque
 - **BarberPro**: aplicação de agendamento e gestão para barbearia (arquitetura em camadas, evolução de automação prévia em Node.js para Java/Spring Boot e front-end).
 - **Portfolio Assistente**: API REST com Spring Boot e Spring AI integrada ao contexto do GitHub.
-- **Sistemas e simuladores em Java/Python**: gerenciador financeiro, simulador de e-commerce, sistema escolar, cinema e CLI de estoque/vendas.
+- **Sistemas e simuladores em Java/JS**: gerenciador financeiro, simulador de e-commerce, sistema escolar, cinema e CLI de estoque/vendas.
 
 ## Vagas Alvo
 - Estágio em desenvolvimento back-end ou full-stack (preferência por Java).
