@@ -1,4 +1,4 @@
-const API_URL = "http://127.0.0.1:8080/api/chat";
+const API_URL = "https://assistente-pessoal-k3dk.onrender.com](https://assistente-pessoal-k3dk.onrender.com";
 
 async function askApi(text) {
     const response = await fetch(API_URL, {
