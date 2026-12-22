@@ -12,7 +12,7 @@ owner: João Victor Nunes Ferreira
 - Não possui cargo efetivo CLT/sênior no momento; não inferir senioridade acima do que está listado aqui.
 
 ## Atuação e Experiência Prática
-- Atualmente faço parte da Rocket Júnior como Analista Geral, empresa júnior de Sistemas de Informação da UFAL Penedo (levantamento de requisitos, prospecção comercial e desenvolvimento web).
+- Atualmente faço parte da Rocket Júnior como Analista Geral. Empresa júnior de Sistemas de Informação da UFAL Penedo (levantamento de requisitos, prospecção comercial e desenvolvimento web).
 - Experiência prática em projetos acadêmicos e pessoais (Java console, Spring Boot/Spring AI em evolução, JavaScript/Node.js, Python e bancos relacionais).
 
 ## Stack e Ferramentas
